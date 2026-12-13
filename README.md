@@ -37,7 +37,7 @@ Commands used:
 
 **Improvement:** permitrootlogin was set to no, password authentication was left to enabled and SSH public key authentication was left to enabled.
 
-**Verification:** These configurations were verified using sshd -T.
+**Verification:** These configurations were verified using sshd -t.
 
 ### Firewall Configuration
 **Findings:** The UFW was inactive so there was no rules being enforced.
@@ -55,3 +55,18 @@ Commands used:
 **Improvements:** These service were disabled so unnecessary services weren't running but their packages were kept in case they are needed in the future.
 
 **Verification:** The status of these services were verified using systemctl is-active and systemctl is-enabled.
+
+## Tools and Commands
+The following tools and commands were used during the project.
+
+- hostnamectl - displayed the hostname, operating system and architecture
+- ip -br addr - displayed network interfaces and ip addresses
+- ip route - displayed the network routing table and default gateway
+- ss -tulpn - displayed the listening TCP and UDP ports and the running services
+- systemctl - manages and investigates services
+- sshd -T - displayed the SSH configurations
+- sshd -t - verified SSH configuration syntax
+- apt - used to update Ubuntu packages
+- ufw status verbose - check the status of the firewall and the rules configured
+- systemctl is-active - checks whether a service is active
+- systemctl is-enabled - checks whether a service is enabled  
